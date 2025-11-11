@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: social-content-app-service
+  labels:
+    app: social-content-app
+spec:
+  type: LoadBalancer
+  selector:
+    app: social-content-app
+  ports:
+    - name: http
+      protocol: TCP
+      port: 80
+      targetPort: 3000
+  sessionAffinity: ClientIP

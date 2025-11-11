@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  labels:
+    app: social-content-app
+data:
+  NEXT_PUBLIC_SITE_URL: "http://localhost:3000"
+  NEXT_PUBLIC_APP_NAME: "Social Content Creator"
+  NODE_ENV: "production"
+  NEXT_TELEMETRY_DISABLED: "1"
+  OAUTH_CALLBACK_URL: "http://localhost:3000/api/auth/callback"
+  GOOGLE_VERTEX_AI_LOCATION: "us-central1"
