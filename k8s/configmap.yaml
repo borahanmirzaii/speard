@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: social-branding
+data:
+  NEXT_PUBLIC_SITE_URL: "http://localhost:3000"
+  NEXT_PUBLIC_APP_NAME: "Social Branding Pipeline"
+  NODE_ENV: "production"
+  BRAND_NAME: "Your Name"
+  BRAND_TAGLINE: "Building the future at 19-hour speed"
+  BRAND_LOCATION: "Dubai"

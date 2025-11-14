@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: social-branding
+  labels:
+    name: social-branding
+    environment: production
